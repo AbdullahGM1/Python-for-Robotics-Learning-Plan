@@ -226,6 +226,7 @@
    - Create a robotic arm that can reach for objects
    - Implement inverse kinematics calculations
    - Add object manipulation capabilities
+   - Use [BotsTest](https://botstest.com/) for a [tabletop arm roadmap](https://botstest.com/roadmaps/learn/first-tabletop-arm/) covering workspace, calibration, and the first pick-and-place sequence
 
 6. **Drone Programming with Python**
    - Program autonomous flight patterns
